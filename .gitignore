@@ -1,0 +1,19 @@
+﻿# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.db
+*.sqlite*
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Node / Frontend
+node_modules/
+CRM-Frontend/dist/

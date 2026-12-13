@@ -1,0 +1,421 @@
+/* ==========================================================================
+   DAKINI SALES CRM — MODERN ENTERPRISE DESIGN SYSTEM (WHITE + BLUE)
+   Inspired by Salesforce Lightning & Next-Gen AI Workspaces
+   ========================================================================== */
+
+:root {
+  /* Brand Dakini Slate Lavender / Purple Palette */
+  --primary: #635496;               /* Dakini Deep Lavender / Slate Purple */
+  --primary-hover: #544680;         /* Deep Slate Purple hover */
+  --primary-dark: #3f3366;          /* Deep Purple headings accent */
+  --primary-light: #f4f2f9;         /* Active item bg, tags, pills */
+  --primary-subtle: #e4e0f0;        /* Soft borders, hover highlights */
+  --primary-glow: rgba(99, 84, 150, 0.18);
+  --primary-gradient: linear-gradient(135deg, #635496 0%, #544680 100%);
+  --agent-gradient: linear-gradient(135deg, #3f3366 0%, #635496 50%, #8374b5 100%);
+
+  /* Neutrals & Surfaces */
+  --bg-page: #f8fafc;               /* Crisp slate canvas */
+  --bg-card: #ffffff;               /* Pure white containers */
+  --surface-soft: #f8fafc;          /* Sidebar, headers, hover rows */
+  --surface-hover: #f1f5f9;         /* Table row hover */
+  --surface-alt: #f1f5f9;           /* Secondary pill background */
+
+  /* Borders & Dividers */
+  --border-light: #f1f5f9;
+  --border-default: #e2e8f0;        /* Subtle card border */
+  --border-active: #b8aed7;        /* Focused or selected element border */
+
+  /* Typography Colors */
+  --text-main: #0f172a;             /* High contrast dark slate */
+  --text-body: #334155;             /* Secondary body copy */
+  --text-muted: #64748b;            /* Timestamps, labels, meta */
+  --text-subtle: #94a3b8;           /* Placeholders, disabled */
+  --text-inverse: #ffffff;          /* Text on solid primary button */
+
+  /* Functional Status Colors */
+  --success: #10b981;
+  --success-text: #059669;
+  --success-text-dark: #065f46;
+  --success-bg: #ecfdf5;
+  --success-border: #a7f3d0;
+  --warning: #f59e0b;
+  --warning-text: #d97706;
+  --warning-text-dark: #92400e;
+  --warning-bg: #fffbeb;
+  --warning-border: #fde68a;
+  --danger: #ef4444;
+  --danger-text: #dc2626;
+  --danger-text-dark: #991b1b;
+  --danger-bg: #fef2f2;
+  --danger-border: #fecaca;
+  --info: #0284c7;
+  --info-text: #0284c7;
+  --info-bg: #f0f9ff;
+  --info-border: #bae6fd;
+  --purple-text: #7c3aed;
+  --purple-bg: #f5f3ff;
+  --purple-border: #ddd6fe;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.07), 0 1px 2px -1px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -4px rgba(0, 0, 0, 0.04);
+  --shadow-card: 0 2px 8px -2px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-blue-glow: 0 4px 14px 0 rgba(99, 84, 150, 0.28);
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 220ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Fonts */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+/* ==========================================================================
+   DAKINI SALES CRM — HIGH-CONTRAST DARK THEME
+   ========================================================================== */
+[data-theme="dark"],
+body.dark-mode {
+  /* Brand Slate Lavender / Purple Palette adjusted for dark mode */
+  --primary: #8374b5;
+  --primary-hover: #9d8ec9;
+  --primary-dark: #c4b9e3;
+  --primary-light: rgba(99, 84, 150, 0.20);
+  --primary-subtle: rgba(99, 84, 150, 0.32);
+  --primary-glow: rgba(99, 84, 150, 0.40);
+  --primary-gradient: linear-gradient(135deg, #544680 0%, #8374b5 100%);
+  --agent-gradient: linear-gradient(135deg, #3f3366 0%, #635496 50%, #9d8ec9 100%);
+
+  /* Neutrals & Surfaces (Obsidian Slate) */
+  --bg-page: #0b0f19;              /* Deep obsidian slate canvas */
+  --bg-card: #111827;              /* Rich dark slate card background */
+  --surface-soft: #1e293b;         /* Elevated surface */
+  --surface-hover: #1f2937;        /* Row / pill hover */
+  --surface-alt: #1e293b;
+
+  /* Borders & Dividers */
+  --border-light: #1e293b;
+  --border-default: #334155;       /* Crisp slate border in dark mode */
+  --border-active: #8374b5;
+
+  /* Typography Colors in Dark Mode */
+  --text-main: #f8fafc;            /* Crisp off-white heading */
+  --text-body: #e2e8f0;            /* High-contrast light slate body */
+  --text-muted: #94a3b8;           /* Clear secondary labels */
+  --text-subtle: #94a3b8;          /* Readable placeholders & metadata */
+  --text-inverse: #ffffff;         /* Crisp white text on primary buttons */
+
+  /* Functional Status in Dark Mode */
+  --success-text: #34d399;
+  --success-text-dark: #6ee7b7;
+  --success-bg: rgba(16, 185, 129, 0.15);
+  --success-border: rgba(16, 185, 129, 0.35);
+  --warning-text: #fbbf24;
+  --warning-text-dark: #fcd34d;
+  --warning-bg: rgba(245, 158, 11, 0.15);
+  --warning-border: rgba(245, 158, 11, 0.35);
+  --danger-text: #f87171;
+  --danger-text-dark: #fca5a5;
+  --danger-bg: rgba(239, 68, 68, 0.15);
+  --danger-border: rgba(239, 68, 68, 0.35);
+  --info-text: #38bdf8;
+  --info-bg: rgba(2, 132, 199, 0.15);
+  --info-border: rgba(2, 132, 199, 0.35);
+  --purple-text: #c4b5fd;
+  --purple-bg: rgba(139, 92, 246, 0.16);
+  --purple-border: rgba(139, 92, 246, 0.35);
+
+  /* Dark mode shadows */
+  --shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.4);
+  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.6);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.7);
+  --shadow-card: 0 2px 10px rgba(0, 0, 0, 0.45);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: var(--radius-full);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Typography Helpers */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  color: var(--text-main);
+  line-height: 1.25;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+input, select, textarea {
+  font-family: inherit;
+  font-size: 0.875rem;
+}
+
+/* Common Layout Containers */
+.app-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  background: var(--bg-page);
+}
+
+.main-layout {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
+
+.content-viewport {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 1.5rem 2rem 3rem 2rem;
+  background: var(--bg-page);
+  scroll-behavior: smooth;
+}
+
+@media (max-width: 1024px) {
+  .content-viewport {
+    padding: 1rem 1rem 2.5rem 1rem;
+  }
+}
+
+/* ==========================================================================
+   DARK THEME COMPONENT & CONTAINER OVERRIDES
+   ========================================================================== */
+[data-theme="dark"] ::-webkit-scrollbar-thumb {
+  background: #334155;
+}
+[data-theme="dark"] ::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+[data-theme="dark"] .crm-card,
+[data-theme="dark"] .kpi-card,
+[data-theme="dark"] .deal-card,
+[data-theme="dark"] .flow-step-card,
+[data-theme="dark"] .inbox-layout,
+[data-theme="dark"] .lead-detail-header,
+[data-theme="dark"] .modal-box,
+[data-theme="dark"] .crm-sidebar,
+[data-theme="dark"] .crm-topbar,
+[data-theme="dark"] .crm-agent-dock,
+[data-theme="dark"] .crm-preview-drawer {
+  background-color: var(--bg-card);
+  border-color: var(--border-default);
+  color: var(--text-main);
+}
+
+[data-theme="dark"] .input-field,
+[data-theme="dark"] input:not([type="checkbox"]):not([type="radio"]),
+[data-theme="dark"] select,
+[data-theme="dark"] textarea {
+  background-color: var(--surface-soft);
+  color: var(--text-main);
+  border-color: var(--border-default);
+  color-scheme: dark;
+}
+
+[data-theme="dark"] select option {
+  background-color: var(--bg-card, #0f172a);
+  color: var(--text-main, #f8fafc);
+  color-scheme: dark;
+}
+
+[data-theme="dark"] .input-field:focus,
+[data-theme="dark"] input:focus,
+[data-theme="dark"] select:focus,
+[data-theme="dark"] textarea:focus {
+  border-color: var(--primary);
+  background-color: var(--bg-card);
+}
+
+[data-theme="dark"] .topbar-search-trigger {
+  background: var(--surface-soft);
+  border-color: var(--border-default);
+  color: var(--text-muted);
+}
+[data-theme="dark"] .topbar-search-trigger:hover {
+  background: var(--surface-hover);
+  border-color: #475569;
+}
+
+[data-theme="dark"] .topbar-avatar-pill {
+  background: var(--surface-soft);
+  border-color: var(--border-default);
+}
+[data-theme="dark"] .topbar-avatar-pill:hover {
+  border-color: var(--primary);
+}
+
+[data-theme="dark"] .nav-item {
+  color: var(--text-body);
+}
+[data-theme="dark"] .nav-item:hover {
+  background: var(--surface-hover);
+  color: var(--text-main);
+}
+[data-theme="dark"] .nav-item.active {
+  background: var(--primary-light);
+  color: var(--primary);
+}
+
+[data-theme="dark"] .tab-btn {
+  color: var(--text-muted);
+}
+[data-theme="dark"] .tab-btn:hover {
+  color: var(--text-main);
+  background: var(--surface-hover);
+}
+[data-theme="dark"] .tab-btn.active {
+  color: var(--primary);
+  border-bottom-color: var(--primary);
+}
+
+[data-theme="dark"] table th {
+  background: var(--surface-soft);
+  color: var(--text-muted);
+  border-bottom-color: var(--border-default);
+}
+[data-theme="dark"] table td {
+  border-bottom-color: var(--border-default);
+  color: var(--text-body);
+}
+[data-theme="dark"] table tr:hover td {
+  background: var(--surface-hover);
+}
+
+[data-theme="dark"] .sidebar-footer-card {
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+  border-color: var(--border-default);
+}
+
+[data-theme="dark"] .suggested-prompt-btn {
+  background: var(--surface-soft);
+  border-color: var(--border-default);
+  color: var(--text-main);
+}
+[data-theme="dark"] .suggested-prompt-btn:hover {
+  background: var(--surface-hover);
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+[data-theme="dark"] .agent-dock-footer {
+  background: var(--bg-card);
+  border-top-color: var(--border-default);
+}
+[data-theme="dark"] .agent-input-container {
+  background: var(--surface-soft);
+  border-color: var(--border-default);
+}
+[data-theme="dark"] .agent-chat-input {
+  color: var(--text-main);
+}
+
+[data-theme="dark"] .badge-blue {
+  background: rgba(59, 130, 246, 0.2);
+  color: #93c5fd;
+  border-color: rgba(59, 130, 246, 0.4);
+}
+[data-theme="dark"] .badge-green {
+  background: rgba(16, 185, 129, 0.2);
+  color: #6ee7b7;
+  border-color: rgba(16, 185, 129, 0.4);
+}
+[data-theme="dark"] .badge-amber {
+  background: rgba(245, 158, 11, 0.2);
+  color: #fcd34d;
+  border-color: rgba(245, 158, 11, 0.4);
+}
+[data-theme="dark"] .badge-red {
+  background: rgba(239, 68, 68, 0.2);
+  color: #fca5a5;
+  border-color: rgba(239, 68, 68, 0.4);
+}
+[data-theme="dark"] .badge-purple {
+  background: rgba(168, 85, 247, 0.2);
+  color: #d8b4fe;
+  border-color: rgba(168, 85, 247, 0.4);
+}
+[data-theme="dark"] .badge-gray {
+  background: rgba(148, 163, 184, 0.2);
+  color: #cbd5e1;
+  border-color: rgba(148, 163, 184, 0.4);
+}
+
+[data-theme="dark"] .nav-item.active {
+  color: var(--primary-dark);
+}
+
+[data-theme="dark"] .kanban-column {
+  background: var(--surface-soft);
+  border-color: var(--border-default);
+}
+
+[data-theme="dark"] .lead-detail-header {
+  background: var(--bg-card);
+  border-color: var(--border-default);
+}
+
+[data-theme="dark"] ::placeholder {
+  color: var(--text-subtle);
+  opacity: 1;
+}
+
